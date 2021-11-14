@@ -6,7 +6,7 @@ FULL URL: `http://DOMAIN/URL`
 
 * `/api/position/` 
     * Supported request methods: **GET**, **POST**
-        * `GET`: Return all the stores positions
+        * `GET`: Return all the stored positions
         * `POST`: Load a position of a user (*required parameters*: `user`, `latitude` and `longitude`)
 
 
@@ -20,7 +20,7 @@ FULL URL: `http://DOMAIN/URL`
 
 * `/api/user/`
     * Supported request methods: **GET**, **POST**
-        * `GET`: Return all the stores users
+        * `GET`: Return all the stored users
         * `POST`: Add a new user (*required parameters*: `user_id` - *optional parameters*: `name`)
 
 * `/api/user/USER_ID`
@@ -29,7 +29,7 @@ FULL URL: `http://DOMAIN/URL`
 
 * `/api/group/`
     * Supported request methods: **GET**, **POST**
-        * `GET`: Return all the stores groups
+        * `GET`: Return all the stored groups
         * `POST`: Add a new group (*required parameters*: `group_id` - *optional parameters*: `name`, `users (NOTE: list of user ids)`)
 
 * `/api/user/GROUP_ID`
