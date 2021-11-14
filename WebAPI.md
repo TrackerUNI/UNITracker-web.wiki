@@ -1,5 +1,9 @@
 # UNITracker web API
 
+FULL URL: `http://DOMAIN/URL`
+
+## URLS
+
 * `/api/position/` 
     * Supported request methods: **GET**, **POST**
         * `GET`: Return all the stores positions
@@ -35,4 +39,4 @@
 * `/api/group/GROUP_ID/members`
     * Supported request methods: **GET**, **POST**
         * `GET`: Return all member of the group with `GROUP_ID` id
-        * `POST`: Add a new members to the group with `GROUP_ID` id(*required parameters*: `users (NOTE: list of user ids)`)
+        * `POST`: Add new members to the group with `GROUP_ID` id(*required parameters*: `users (NOTE: list of user ids)`)
