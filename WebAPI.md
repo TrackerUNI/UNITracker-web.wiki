@@ -14,7 +14,7 @@ FULL URL: `http://DOMAIN/URL`
     * Supported request methods: **GET**
         * `GET`: Return the last position of the user with `USER_ID` id.
 
-* `/api/position/group/GROUP_ID` (*NOT IMPLEMENTED YET*)
+* `/api/position/group/GROUP_ID/` (*NOT IMPLEMENTED YET*)
     * Supported request methods: **GET**
         * `GET`: Return the last position of all the users in the group `GROUP_ID`
 
@@ -23,7 +23,7 @@ FULL URL: `http://DOMAIN/URL`
         * `GET`: Return all the stored users
         * `POST`: Add a new user (*required parameters*: `user_id` - *optional parameters*: `name`)
 
-* `/api/user/USER_ID`
+* `/api/user/USER_ID/`
     * Supported request methods: **GET**
         * `GET`: Return details about the user with `USER_ID` id
 
@@ -32,11 +32,11 @@ FULL URL: `http://DOMAIN/URL`
         * `GET`: Return all the stored groups
         * `POST`: Add a new group (*required parameters*: `group_id` - *optional parameters*: `name`, `users (NOTE: list of user ids)`)
 
-* `/api/group/GROUP_ID`
+* `/api/group/GROUP_ID/`
     * Supported request methods: **GET**
         * `GET`: Return details about the group with `GROUP_ID` id
 
-* `/api/group/GROUP_ID/members`
+* `/api/group/GROUP_ID/members/`
     * Supported request methods: **GET**, **POST**
         * `GET`: Return all member of the group with `GROUP_ID` id
         * `POST`: Add new members to the group with `GROUP_ID` id(*required parameters*: `users (NOTE: list of user ids)`)
