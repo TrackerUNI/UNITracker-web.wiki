@@ -16,7 +16,7 @@ FULL URL: `http://DOMAIN/URL`
 
 * `/api/position/group/GROUP_ID` (*NOT IMPLEMENTED YET*)
     * Supported request methods: **GET**
-        * `GET`: Return the last position all all users in the group `GROUP_ID`
+        * `GET`: Return the last position of all the users in the group `GROUP_ID`
 
 * `/api/user/`
     * Supported request methods: **GET**, **POST**
@@ -32,7 +32,7 @@ FULL URL: `http://DOMAIN/URL`
         * `GET`: Return all the stored groups
         * `POST`: Add a new group (*required parameters*: `group_id` - *optional parameters*: `name`, `users (NOTE: list of user ids)`)
 
-* `/api/user/GROUP_ID`
+* `/api/group/GROUP_ID`
     * Supported request methods: **GET**
         * `GET`: Return details about the group with `GROUP_ID` id
 
